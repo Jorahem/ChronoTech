@@ -1,0 +1,75 @@
+<footer id="footer" class="site-footer">
+  <div class="footer-grid">
+
+    <!-- ABOUT SECTION -->
+    <div class="footer-about">
+      <h3 class="footer-heading gradient-text">ChronoTech</h3>
+      <p>
+        Precision Smartwatches • Premium Engineering • Future-Ready Tech  
+        <br><br>
+        123 Watch Lane, Tech City  
+        <br>
+        email: hello@chronotech.example
+      </p>
+
+      <div class="footer-socials">
+        <%= link_to "#", class: "social-icon fb" do %><% end %>
+        <%= link_to "#", class: "social-icon ig" do %><% end %>
+        <%= link_to "#", class: "social-icon tw" do %><% end %>
+        <%= link_to "#", class: "social-icon yt" do %><% end %>
+      </div>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><%= link_to 'Home', root_path %></li>
+        <li><%= link_to 'Features', '#features' %></li>
+        <li><%= link_to 'Products', '#products' %></li>
+        <li><%= link_to 'Gallery', '#gallery' %></li>
+        <li><%= link_to 'Contact', '#contact' %></li>
+      </ul>
+    </div>
+
+    <!-- HELP SECTION -->
+    <div class="footer-help">
+      <h4>Help & Support</h4>
+      <ul>
+        <li><%= link_to "FAQ", "#" %></li>
+        <li><%= link_to "Shipping Info", "#" %></li>
+        <li><%= link_to "Return Policy", "#" %></li>
+        <li><%= link_to "Warranty", "#" %></li>
+        <li><%= link_to "Customer Support", "#" %></li>
+      </ul>
+    </div>
+
+    <!-- MINI PRODUCT SHOWCASE -->
+    <div class="footer-products">
+      <h4>Popular Models</h4>
+
+      <div class="product-thumbs">
+        <%= image_tag "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200", class: "footer-product-img" %>
+        <%= image_tag "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=200", class: "footer-product-img" %>
+        <%= image_tag "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=200", class: "footer-product-img" %>
+      </div>
+    </div>
+
+    <!-- NEWSLETTER -->
+    <div class="footer-newsletter">
+      <h4>Newsletter</h4>
+      <p>Join our mailing list for exclusive offers, new launches & more.</p>
+
+      <%= form_with url: '#', method: :post, local: true do |form| %>
+        <div class="newsletter-field">
+          <%= form.email_field :email, placeholder: 'Your email', required: true %>
+          <%= form.submit 'Subscribe', class: 'btn btn-primary' %>
+        </div>
+      <% end %>
+    </div>
+  </div>
+
+  <div class="copyright">
+    &copy; <%= Time.current.year %> ChronoTech — All rights reserved.
+  </div>
+</footer>

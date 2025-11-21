@@ -1,0 +1,55 @@
+<section class="hero">
+<div class="hero-inner">
+<div class="hero-copy">
+<h1 class="gradient-text">Time, reimagined.</h1>
+<p class="lead">Smartwatches designed for the modern life — sleek, fast, and built to go everywhere with you.</p>
+
+
+<div class="hero-ctas">
+<%= link_to 'Shop Now', '#products', class: 'btn btn-primary' %>
+<%= link_to 'Learn More', '#features', class: 'btn btn-outline' %>
+</div>
+</div>
+
+
+<div class="hero-image">
+<%= image_tag 'https://images.unsplash.com/photo-1612101678636-69a6daeb076e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZGlnaXRhbCUyMHdhdGNofGVufDB8fDB8fHww', alt: 'Smartwatch', class: 'device-image' %>
+</div>
+</div>
+</section>
+
+
+<section id="features" class="features">
+<h2 class="section-title">Why choose ChronoTech</h2>
+<div class="features-grid">
+<% @features.each do |f| %>
+<div class="feature-card">
+<div class="feature-icon"><%= f[:icon] %></div>
+<h3><%= f[:title] %></h3>
+<p><%= f[:description] %></p>
+</div>
+<% end %>
+</div>
+</section>
+
+
+<section id="products" class="products">
+<h2 class="section-title">Featured Products</h2>
+<div class="products-grid">
+<% @products.each do |p| %>
+<div class="product-card">
+<div class="product-image-wrap">
+<%= image_tag p[:image], alt: p[:name], class: 'product-image' %>
+<span class="badge"><%= p[:badge] %></span>
+</div>
+
+
+<div class="product-body">
+<h3><%= p[:name] %></h3>
+<p class="price"><%= p[:price] %></p>
+<%= link_to 'Add to Cart', '#', class: 'btn btn-primary' %>
+</div>
+</div>
+<% end %>
+</div>
+</section>
